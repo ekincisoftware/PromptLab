@@ -1,6 +1,6 @@
 # PromptLab
 
-PromptLab is an AI-based prompt optimization and image evaluation project developed to compare different prompt engineering strategies for text-to-image generation. The system accepts a user prompt, creates multiple prompt variants, generates images with each variant, and evaluates the outputs using manually defined criteria.
+PromptLab is an AI-based prompt optimization and image evaluation project developed to compare different prompt engineering strategies for text-to-image generation. The system accepts a user prompt, creates multiple prompt variants, generates images with each variant, and evaluates the outputs using automatically generated and manually evaluated criteria.
 
 ## Project Purpose
 The main goal of this project is to investigate whether prompt optimization strategies can improve text-to-image generation quality and prompt adherence. The application compares four methods:
@@ -78,7 +78,7 @@ Each run creates a result folder containing:
 ## Notes
 - The application generally works well for simple prompts involving color, object identity, and basic relations.
 - However, like many text-to-image systems, it may occasionally make mistakes in object count, relation accuracy, or fine constraint satisfaction.
-- The seed system ensures reproducibility: the same manual seed reproduces the same images.
+- The seed system supports reproducibility when prompts, models, and generation settings remain unchanged.
 
 ## Example Test Prompts
 - A yellow sunflower in a blue ceramic vase on a wooden table
@@ -91,5 +91,5 @@ Each run creates a result folder containing:
 - Software Engineering – 4th Year Student
 - Course: Prompt Engineering
 
-## License
+## Academic Use
 This project was prepared for academic use.
