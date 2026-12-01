@@ -46,7 +46,7 @@ The main goal of this project is to investigate whether prompt optimization stra
 ## Installation
 ### 1. Clone or download the project
 ```bash
-git clone <your-repository-link>
+git clone https://github.com/ekincisoftware/PromptLab
 cd PromptLab
 ```
 
@@ -84,12 +84,12 @@ Each run creates a result folder containing:
 - A yellow sunflower in a blue ceramic vase on a wooden table
 - A red sports car next to a blue house
 - Exactly three white candles on a dark wooden table
-- A small brown teddy bear under a wooden chair
 - A mountain landscape with a lake, pine trees and a wooden cabin at sunset
 
-## Authors
-- Software Engineering Project Team
-- Course project: Prompt Engineering / Generative AI project
+## Author
+**Furkan Ekinci**
+- Software Engineering – 4th Year Student
+- Course: Prompt Engineering
 
 ## License
 This project was prepared for academic use.
