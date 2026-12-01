@@ -48,3 +48,48 @@ The main goal of this project is to investigate whether prompt optimization stra
 ```bash
 git clone <your-repository-link>
 cd PromptLab
+```
+
+### 2. Install dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Run the notebook
+Open the notebook in **Google Colab** and run all cells in order.
+
+If using Colab:
+- Select **GPU runtime**
+- Run the installation/model loading cells
+- Run the final Gradio launch cell
+
+## Recommended Runtime
+- Python 3.10+
+- GPU recommended (for example NVIDIA T4 in Google Colab)
+
+## Output Files
+Each run creates a result folder containing:
+- generated images for all four methods
+- prompt information
+- evaluation criteria
+- seed information
+- `run_data.json`
+
+## Notes
+- The application generally works well for simple prompts involving color, object identity, and basic relations.
+- However, like many text-to-image systems, it may occasionally make mistakes in object count, relation accuracy, or fine constraint satisfaction.
+- The seed system ensures reproducibility: the same manual seed reproduces the same images.
+
+## Example Test Prompts
+- A yellow sunflower in a blue ceramic vase on a wooden table
+- A red sports car next to a blue house
+- Exactly three white candles on a dark wooden table
+- A small brown teddy bear under a wooden chair
+- A mountain landscape with a lake, pine trees and a wooden cabin at sunset
+
+## Authors
+- Software Engineering Project Team
+- Course project: Prompt Engineering / Generative AI project
+
+## License
+This project was prepared for academic use.
