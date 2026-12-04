@@ -74,6 +74,7 @@ Each run creates a result folder containing:
 - evaluation criteria
 - seed information
 - `run_data.json`
+- `evaluation.json` (after evaluation)
 
 ## Notes
 - The application generally works well for simple prompts involving color, object identity, and basic relations.
@@ -82,14 +83,17 @@ Each run creates a result folder containing:
 
 ## Example Test Prompts
 - A yellow sunflower in a blue ceramic vase on a wooden table
-- A red sports car next to a blue house
-- Exactly three white candles on a dark wooden table
-- A mountain landscape with a lake, pine trees and a wooden cabin at sunset
+- a red sports car on road blue sky
+- A red rose in a glass vase on a wooden table
+- A wooden cabin in a snowy forest
+- A wooden cabin beside a lake with pine trees and snow-covered mountains
+
+Selected generated images, run metadata and CPS evaluation results are available in the [examples](examples/) folder.
 
 ## Author
 **Furkan Ekinci**
 - Software Engineering – 4th Year Student
-- Course: Prompt Engineering
+- Course: Mastering Prompt Engineering for Generative AI
 
 ## Academic Use
 This project was prepared for academic use.
