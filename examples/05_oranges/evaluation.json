@@ -1,0 +1,66 @@
+{
+  "criteria": [
+    "Oranges are in a ceramic bowl",
+    "The bowl is on a marble kitchen counter",
+    "There is one bowl",
+    "The bowl contains multiple oranges",
+    "The counter is made of marble"
+  ],
+  "results": {
+    "Original": {
+      "passed": 5,
+      "total": 5,
+      "cps": 100,
+      "selected_criteria": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "Zero-shot": {
+      "passed": 5,
+      "total": 5,
+      "cps": 100,
+      "selected_criteria": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "Few-shot": {
+      "passed": 5,
+      "total": 5,
+      "cps": 100,
+      "selected_criteria": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "Constraint-aware": {
+      "passed": 5,
+      "total": 5,
+      "cps": 100,
+      "selected_criteria": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "best_methods": [
+    "Original",
+    "Zero-shot",
+    "Few-shot",
+    "Constraint-aware"
+  ],
+  "best_score": 100
+}

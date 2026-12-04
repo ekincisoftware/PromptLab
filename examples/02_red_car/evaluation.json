@@ -1,0 +1,56 @@
+{
+  "criteria": [
+    "A red sports car is on a road",
+    "The sky is blue",
+    "The car is on the road"
+  ],
+  "results": {
+    "Original": {
+      "passed": 3,
+      "total": 3,
+      "cps": 100,
+      "selected_criteria": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Zero-shot": {
+      "passed": 3,
+      "total": 3,
+      "cps": 100,
+      "selected_criteria": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Few-shot": {
+      "passed": 3,
+      "total": 3,
+      "cps": 100,
+      "selected_criteria": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Constraint-aware": {
+      "passed": 3,
+      "total": 3,
+      "cps": 100,
+      "selected_criteria": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "best_methods": [
+    "Original",
+    "Zero-shot",
+    "Few-shot",
+    "Constraint-aware"
+  ],
+  "best_score": 100
+}

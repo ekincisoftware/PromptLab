@@ -1,0 +1,66 @@
+{
+  "criteria": [
+    "A silver laptop is visible",
+    "The laptop is on a wooden desk",
+    "There is a window nearby",
+    "The window is not touching the laptop",
+    "The laptop is not touching the window"
+  ],
+  "results": {
+    "Original": {
+      "passed": 5,
+      "total": 5,
+      "cps": 100,
+      "selected_criteria": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "Zero-shot": {
+      "passed": 5,
+      "total": 5,
+      "cps": 100,
+      "selected_criteria": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "Few-shot": {
+      "passed": 5,
+      "total": 5,
+      "cps": 100,
+      "selected_criteria": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "Constraint-aware": {
+      "passed": 5,
+      "total": 5,
+      "cps": 100,
+      "selected_criteria": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "best_methods": [
+    "Original",
+    "Zero-shot",
+    "Few-shot",
+    "Constraint-aware"
+  ],
+  "best_score": 100
+}

@@ -1,0 +1,93 @@
+{
+  "user_prompt": "A wooden cabin beside a lake with pine trees and snow-covered mountains",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "image_model": "Stable Diffusion 1.5",
+  "raw_prompts": {
+    "original": "A wooden cabin beside a lake with pine trees and snow-covered mountains",
+    "zero_shot": "A cozy wooden cabin nestled beside a serene lake framed by towering pine trees and snow-capped mountains in winter twilight.",
+    "few_shot": "A cozy wooden cabin beside a serene lake framed by towering pine trees and snow-capped mountains, soft winter sunlight, frosty air, detailed wood grain.",
+    "constraint_aware": "A wooden cabin beside a serene lake framed by tall pine trees and snow-capped mountains in winter twilight."
+  },
+  "corrected_prompts": {
+    "original": "A wooden cabin beside a lake with pine trees and snow-covered mountains",
+    "zero_shot": "A cozy wooden cabin nestled beside a serene lake framed by towering pine trees and snow-capped mountains in winter twilight.",
+    "few_shot": "A cozy wooden cabin beside a serene lake framed by towering pine trees and snow-capped mountains, soft winter sunlight, frosty air, detailed wood grain.",
+    "constraint_aware": "A wooden cabin beside a serene lake framed by tall pine trees and snow-capped mountains in winter twilight."
+  },
+  "final_prompts": {
+    "original": "A wooden cabin beside a lake with pine trees and snow-covered mountains",
+    "zero_shot": "A cozy wooden cabin nestled beside a serene lake framed by towering pine trees and snow-capped mountains in winter twilight.",
+    "few_shot": "A cozy wooden cabin beside a serene lake framed by towering pine trees and snow-capped mountains, soft winter sunlight, frosty air, detailed wood grain.",
+    "constraint_aware": "A wooden cabin beside a serene lake framed by tall pine trees and snow-capped mountains in winter twilight."
+  },
+  "correction_reports": {
+    "zero_shot": {
+      "before": "A cozy wooden cabin nestled beside a serene lake framed by towering pine trees and snow-capped mountains in winter twilight.",
+      "after": "A cozy wooden cabin nestled beside a serene lake framed by towering pine trees and snow-capped mountains in winter twilight.",
+      "history": [
+        {
+          "round": 1,
+          "status": "PASS"
+        }
+      ],
+      "verification": {
+        "status": "PASS",
+        "reason": "All original constraints preserved",
+        "incorrect_phrase": "",
+        "replacement": ""
+      }
+    },
+    "few_shot": {
+      "before": "A cozy wooden cabin beside a serene lake framed by towering pine trees and snow-capped mountains, soft winter sunlight, frosty air, detailed wood grain.",
+      "after": "A cozy wooden cabin beside a serene lake framed by towering pine trees and snow-capped mountains, soft winter sunlight, frosty air, detailed wood grain.",
+      "history": [
+        {
+          "round": 1,
+          "status": "PASS"
+        }
+      ],
+      "verification": {
+        "status": "PASS",
+        "reason": "All original constraints preserved",
+        "incorrect_phrase": "",
+        "replacement": ""
+      }
+    },
+    "constraint_aware": {
+      "before": "A wooden cabin beside a serene lake framed by tall pine trees and snow-capped mountains in winter twilight.",
+      "after": "A wooden cabin beside a serene lake framed by tall pine trees and snow-capped mountains in winter twilight.",
+      "history": [
+        {
+          "round": 1,
+          "status": "PASS"
+        }
+      ],
+      "verification": {
+        "status": "PASS",
+        "reason": "All original constraints preserved",
+        "incorrect_phrase": "",
+        "replacement": ""
+      }
+    }
+  },
+  "criteria": [
+    "A wooden cabin is visible",
+    "The cabin is beside a lake",
+    "Pine trees are visible near the cabin",
+    "Snow-covered mountains are visible in the background",
+    "The lake is adjacent to the cabin"
+  ],
+  "negative_prompt": "blurry, low quality, distorted, watermark, text",
+  "seed": 2831521210,
+  "seed_mode": "random",
+  "steps": 25,
+  "guidance_scale": 7.5,
+  "width": 512,
+  "height": 512,
+  "images": {
+    "original": "/content/promptlab_results/runs/20261204_151833_540366/original.png",
+    "zero_shot": "/content/promptlab_results/runs/20261204_151833_540366/zero_shot.png",
+    "few_shot": "/content/promptlab_results/runs/20261204_151833_540366/few_shot.png",
+    "constraint_aware": "/content/promptlab_results/runs/20261204_151833_540366/constraint_aware.png"
+  }
+}

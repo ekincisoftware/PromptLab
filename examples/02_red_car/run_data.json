@@ -1,0 +1,120 @@
+{
+  "user_prompt": "a red sports car on road blue sky",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "image_model": "Stable Diffusion 1.5",
+  "raw_prompts": {
+    "original": "a red sports car on road blue sky",
+    "zero_shot": "A sleek red sports car speeding down a winding road under a bright blue sky with fluffy clouds.",
+    "few_shot": "A sleek red sports car on a winding road under a bright blue sky, high contrast, dynamic lighting, modern design details.",
+    "constraint_aware": "A sleek red sports car parked on a winding road under a bright blue sky."
+  },
+  "corrected_prompts": {
+    "original": "a red sports car on road blue sky",
+    "zero_shot": "A sleek red sports car speeding down a winding road under a bright blue sky with fluffy clouds.",
+    "few_shot": "A sleek red sports car on a winding road under a bright blue sky, high contrast, dynamic lighting, modern design details.",
+    "constraint_aware": "A sleek red sports car on a bright blue sky."
+  },
+  "final_prompts": {
+    "original": "a red sports car on road blue sky",
+    "zero_shot": "A sleek red sports car speeding down a winding road under a bright blue sky with fluffy clouds.",
+    "few_shot": "A sleek red sports car on a winding road under a bright blue sky, high contrast, dynamic lighting, modern design details.",
+    "constraint_aware": "A sleek red sports car on a bright blue sky."
+  },
+  "correction_reports": {
+    "zero_shot": {
+      "before": "A sleek red sports car speeding down a winding road under a bright blue sky with fluffy clouds.",
+      "after": "A sleek red sports car speeding down a winding road under a bright blue sky with fluffy clouds.",
+      "history": [
+        {
+          "round": 1,
+          "status": "REJECTED",
+          "reason": "Replacement not supported by original",
+          "critique": {
+            "status": "FAIL",
+            "reason": "Incorrect sky color",
+            "incorrect_phrase": "blue sky",
+            "replacement": "a red sports car on a road red sky"
+          }
+        }
+      ],
+      "verification": {
+        "status": "FAIL",
+        "reason": "Incorrect sky color",
+        "incorrect_phrase": "blue sky",
+        "replacement": "a red sports car on a road red sky"
+      }
+    },
+    "few_shot": {
+      "before": "A sleek red sports car on a winding road under a bright blue sky, high contrast, dynamic lighting, modern design details.",
+      "after": "A sleek red sports car on a winding road under a bright blue sky, high contrast, dynamic lighting, modern design details.",
+      "history": [
+        {
+          "round": 1,
+          "status": "PASS"
+        }
+      ],
+      "verification": {
+        "status": "PASS",
+        "reason": "All original constraints preserved",
+        "incorrect_phrase": "",
+        "replacement": ""
+      }
+    },
+    "constraint_aware": {
+      "before": "A sleek red sports car parked on a winding road under a bright blue sky.",
+      "after": "A sleek red sports car on a bright blue sky.",
+      "history": [
+        {
+          "round": 1,
+          "status": "ACCEPTED",
+          "reason": "Supported replacement",
+          "critique": {
+            "status": "FAIL",
+            "reason": "Incorrect spatial relationship",
+            "incorrect_phrase": "parked on a winding road",
+            "replacement": "on"
+          }
+        },
+        {
+          "round": 2,
+          "status": "ACCEPTED",
+          "reason": "Supported replacement",
+          "critique": {
+            "status": "FAIL",
+            "reason": "Wrong spatial relationship",
+            "incorrect_phrase": "on under",
+            "replacement": "on"
+          }
+        },
+        {
+          "round": 3,
+          "status": "PASS"
+        }
+      ],
+      "verification": {
+        "status": "PASS",
+        "reason": "All original constraints preserved",
+        "incorrect_phrase": "",
+        "replacement": ""
+      }
+    }
+  },
+  "criteria": [
+    "A red sports car is on a road",
+    "The sky is blue",
+    "The car is on the road"
+  ],
+  "negative_prompt": "blurry, low quality, distorted, watermark, text",
+  "seed": 590878795,
+  "seed_mode": "manual",
+  "steps": 25,
+  "guidance_scale": 7.5,
+  "width": 512,
+  "height": 512,
+  "images": {
+    "original": "/content/promptlab_results/runs/20261204_182948_365748/original.png",
+    "zero_shot": "/content/promptlab_results/runs/20261204_182948_365748/zero_shot.png",
+    "few_shot": "/content/promptlab_results/runs/20261204_182948_365748/few_shot.png",
+    "constraint_aware": "/content/promptlab_results/runs/20261204_182948_365748/constraint_aware.png"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "user_prompt": "A man with red umbrella walking on city park while raining and storming",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "image_model": "Stable Diffusion 1.5",
+  "raw_prompts": {
+    "original": "A man with red umbrella walking on city park while raining and storming",
+    "zero_shot": "A man in a red umbrella walks through a city park during heavy rain and thunderstorms.",
+    "few_shot": "A man wearing a red umbrella walking through a city park during a rainy storm, blurred raindrops, dark clouds, wet pavement, clear focus on face.",
+    "constraint_aware": "A man wearing a raincoat holds a red umbrella as he walks through a city park during heavy rain and thunderstorms."
+  },
+  "corrected_prompts": {
+    "original": "A man with red umbrella walking on city park while raining and storming",
+    "zero_shot": "A man in a red umbrella walking on a city park during raining and storming.",
+    "few_shot": "A man wearing a red umbrella walking on a city park during a rainy storm, blurred raindrops, dark clouds, wet pavement, clear focus on face.",
+    "constraint_aware": "A man wearing a raincoat holds a red umbrella as he walks through a city park during heavy rain and rain."
+  },
+  "final_prompts": {
+    "original": "A man with red umbrella walking on city park while raining and storming",
+    "zero_shot": "A man in a red umbrella walking on a city park during raining and storming.",
+    "few_shot": "A man wearing a red umbrella walking on a city park during a rainy storm, blurred raindrops, dark clouds, wet pavement, clear focus on face.",
+    "constraint_aware": "A man wearing a raincoat holds a red umbrella as he walks through a city park during heavy rain and rain."
+  },
+  "correction_reports": {
+    "zero_shot": {
+      "before": "A man in a red umbrella walks through a city park during heavy rain and thunderstorms.",
+      "after": "A man in a red umbrella walking on a city park during raining and storming.",
+      "history": [
+        {
+          "round": 1,
+          "status": "ACCEPTED",
+          "reason": "Supported replacement",
+          "critique": {
+            "status": "FAIL",
+            "reason": "Wrong weather description",
+            "incorrect_phrase": "thunderstorms",
+            "replacement": "storming"
+          }
+        },
+        {
+          "round": 2,
+          "status": "ACCEPTED",
+          "reason": "Supported replacement",
+          "critique": {
+            "status": "FAIL",
+            "reason": "Wrong spatial relationship",
+            "incorrect_phrase": "walks through",
+            "replacement": "walking on"
+          }
+        },
+        {
+          "round": 3,
+          "status": "ACCEPTED",
+          "reason": "Supported replacement",
+          "critique": {
+            "status": "FAIL",
+            "reason": "Wrong weather description",
+            "incorrect_phrase": "heavy rain",
+            "replacement": "raining"
+          }
+        }
+      ],
+      "verification": {
+        "status": "PASS",
+        "reason": "All original constraints preserved",
+        "incorrect_phrase": "",
+        "replacement": ""
+      }
+    },
+    "few_shot": {
+      "before": "A man wearing a red umbrella walking through a city park during a rainy storm, blurred raindrops, dark clouds, wet pavement, clear focus on face.",
+      "after": "A man wearing a red umbrella walking on a city park during a rainy storm, blurred raindrops, dark clouds, wet pavement, clear focus on face.",
+      "history": [
+        {
+          "round": 1,
+          "status": "ACCEPTED",
+          "reason": "Supported replacement",
+          "critique": {
+            "status": "FAIL",
+            "reason": "Wrong spatial relationship",
+            "incorrect_phrase": "walking through",
+            "replacement": "walking on"
+          }
+        },
+        {
+          "round": 2,
+          "status": "REJECTED",
+          "reason": "Replacement not supported by original",
+          "critique": {
+            "status": "FAIL",
+            "reason": "Wrong spatial relationship",
+            "incorrect_phrase": "walking on a city park",
+            "replacement": "walking on a city park while"
+          }
+        }
+      ],
+      "verification": {
+        "status": "FAIL",
+        "reason": "Wrong spatial relationship",
+        "incorrect_phrase": "walking on a city park",
+        "replacement": "walking on a city park while"
+      }
+    },
+    "constraint_aware": {
+      "before": "A man wearing a raincoat holds a red umbrella as he walks through a city park during heavy rain and thunderstorms.",
+      "after": "A man wearing a raincoat holds a red umbrella as he walks through a city park during heavy rain and rain.",
+      "history": [
+        {
+          "round": 1,
+          "status": "ACCEPTED",
+          "reason": "Supported replacement",
+          "critique": {
+            "status": "FAIL",
+            "reason": "Wrong weather description",
+            "incorrect_phrase": "thunderstorms",
+            "replacement": "rain"
+          }
+        },
+        {
+          "round": 2,
+          "status": "REJECTED",
+          "reason": "Invalid replacement"
+        }
+      ],
+      "verification": {
+        "status": "FAIL",
+        "reason": "Wrong weather description",
+        "incorrect_phrase": "storming",
+        "replacement": "rain"
+      }
+    }
+  },
+  "criteria": [
+    "A man is walking in a city park",
+    "The man is carrying a red umbrella",
+    "It is raining and storming in the background",
+    "The man is the main subject",
+    "The park setting is rainy and stormy"
+  ],
+  "negative_prompt": "blurry, low quality, distorted, watermark, text",
+  "seed": 925834462,
+  "seed_mode": "random",
+  "steps": 25,
+  "guidance_scale": 7.5,
+  "width": 512,
+  "height": 512,
+  "images": {
+    "original": "/content/promptlab_results/runs/20261204_153210_719362/original.png",
+    "zero_shot": "/content/promptlab_results/runs/20261204_153210_719362/zero_shot.png",
+    "few_shot": "/content/promptlab_results/runs/20261204_153210_719362/few_shot.png",
+    "constraint_aware": "/content/promptlab_results/runs/20261204_153210_719362/constraint_aware.png"
+  }
+}

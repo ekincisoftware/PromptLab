@@ -1,0 +1,100 @@
+{
+  "user_prompt": "a silver laptop on wooden desk  next to window",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "image_model": "Stable Diffusion 1.5",
+  "raw_prompts": {
+    "original": "a silver laptop on wooden desk  next to window",
+    "zero_shot": "A sleek silver laptop on a rustic wooden desk near a large window, sunlight filtering through blinds.",
+    "few_shot": "A sleek silver laptop on a wooden desk near a large window, soft natural light streaming in, clean lines, clear details.",
+    "constraint_aware": "silver laptop on wooden desk near large window with sunlight streaming in"
+  },
+  "corrected_prompts": {
+    "original": "a silver laptop on wooden desk  next to window",
+    "zero_shot": "A sleek silver laptop on a rustic wooden desk near a large window, sunlight filtering through blinds.",
+    "few_shot": "A sleek silver laptop on a wooden desk near a large window, soft natural light streaming in, clean lines, clear details.",
+    "constraint_aware": "silver laptop on wooden desk near large window with sunlight streaming in"
+  },
+  "final_prompts": {
+    "original": "a silver laptop on wooden desk  next to window",
+    "zero_shot": "A sleek silver laptop on a rustic wooden desk near a large window, sunlight filtering through blinds.",
+    "few_shot": "A sleek silver laptop on a wooden desk near a large window, soft natural light streaming in, clean lines, clear details.",
+    "constraint_aware": "silver laptop on wooden desk near large window with sunlight streaming in"
+  },
+  "correction_reports": {
+    "zero_shot": {
+      "before": "A sleek silver laptop on a rustic wooden desk near a large window, sunlight filtering through blinds.",
+      "after": "A sleek silver laptop on a rustic wooden desk near a large window, sunlight filtering through blinds.",
+      "history": [
+        {
+          "round": 1,
+          "status": "PASS"
+        }
+      ],
+      "verification": {
+        "status": "PASS",
+        "reason": "All original constraints preserved",
+        "incorrect_phrase": "",
+        "replacement": ""
+      }
+    },
+    "few_shot": {
+      "before": "A sleek silver laptop on a wooden desk near a large window, soft natural light streaming in, clean lines, clear details.",
+      "after": "A sleek silver laptop on a wooden desk near a large window, soft natural light streaming in, clean lines, clear details.",
+      "history": [
+        {
+          "round": 1,
+          "status": "PASS"
+        }
+      ],
+      "verification": {
+        "status": "PASS",
+        "reason": "All original constraints preserved",
+        "incorrect_phrase": "",
+        "replacement": ""
+      }
+    },
+    "constraint_aware": {
+      "before": "silver laptop on wooden desk near large window with sunlight streaming in",
+      "after": "silver laptop on wooden desk near large window with sunlight streaming in",
+      "history": [
+        {
+          "round": 1,
+          "status": "REJECTED",
+          "reason": "Replacement not supported by original",
+          "critique": {
+            "status": "FAIL",
+            "reason": "Wrong spatial relationship",
+            "incorrect_phrase": "near large window",
+            "replacement": "beside"
+          }
+        }
+      ],
+      "verification": {
+        "status": "FAIL",
+        "reason": "Wrong spatial relationship",
+        "incorrect_phrase": "near large window",
+        "replacement": "beside"
+      }
+    }
+  },
+  "criteria": [
+    "A silver laptop is visible",
+    "The laptop is on a wooden desk",
+    "There is a window nearby",
+    "The window is not touching the laptop",
+    "The laptop is not touching the window"
+  ],
+  "negative_prompt": "blurry, low quality, distorted, watermark, text",
+  "seed": 1936282538,
+  "seed_mode": "random",
+  "steps": 25,
+  "guidance_scale": 7.5,
+  "width": 512,
+  "height": 512,
+  "images": {
+    "original": "/content/promptlab_results/runs/20261204_152518_804980/original.png",
+    "zero_shot": "/content/promptlab_results/runs/20261204_152518_804980/zero_shot.png",
+    "few_shot": "/content/promptlab_results/runs/20261204_152518_804980/few_shot.png",
+    "constraint_aware": "/content/promptlab_results/runs/20261204_152518_804980/constraint_aware.png"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "user_prompt": "oranges in a ceramic bowl on a marble kitchen counter",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "image_model": "Stable Diffusion 1.5",
+  "raw_prompts": {
+    "original": "oranges in a ceramic bowl on a marble kitchen counter",
+    "zero_shot": "Oranges in a rustic ceramic bowl, nestled on a weathered marble kitchen counter with subtle patina.",
+    "few_shot": "A vibrant photograph of oranges in a ceramic bowl on a marble kitchen counter, warm ambient light, detailed textures, clear focus.",
+    "constraint_aware": "Oranges (3) in green ceramic bowl on white marble countertop, sunlight casting shadows."
+  },
+  "corrected_prompts": {
+    "original": "oranges in a ceramic bowl on a marble kitchen counter",
+    "zero_shot": "Oranges in a rustic ceramic bowl, nestled on a weathered marble kitchen counter with subtle patina.",
+    "few_shot": "A vibrant photograph of oranges in a ceramic bowl on a marble kitchen counter, warm ambient light, detailed textures, clear focus.",
+    "constraint_aware": "Oranges (3) in green ceramic bowl on white marble countertop, sunlight casting shadows."
+  },
+  "final_prompts": {
+    "original": "oranges in a ceramic bowl on a marble kitchen counter",
+    "zero_shot": "Oranges in a rustic ceramic bowl, nestled on a weathered marble kitchen counter with subtle patina.",
+    "few_shot": "A vibrant photograph of oranges in a ceramic bowl on a marble kitchen counter, warm ambient light, detailed textures, clear focus.",
+    "constraint_aware": "Oranges (3) in green ceramic bowl on white marble countertop, sunlight casting shadows."
+  },
+  "correction_reports": {
+    "zero_shot": {
+      "before": "Oranges in a rustic ceramic bowl, nestled on a weathered marble kitchen counter with subtle patina.",
+      "after": "Oranges in a rustic ceramic bowl, nestled on a weathered marble kitchen counter with subtle patina.",
+      "history": [
+        {
+          "round": 1,
+          "status": "PASS"
+        }
+      ],
+      "verification": {
+        "status": "PASS",
+        "reason": "All original constraints preserved",
+        "incorrect_phrase": "",
+        "replacement": ""
+      }
+    },
+    "few_shot": {
+      "before": "A vibrant photograph of oranges in a ceramic bowl on a marble kitchen counter, warm ambient light, detailed textures, clear focus.",
+      "after": "A vibrant photograph of oranges in a ceramic bowl on a marble kitchen counter, warm ambient light, detailed textures, clear focus.",
+      "history": [
+        {
+          "round": 1,
+          "status": "PASS"
+        }
+      ],
+      "verification": {
+        "status": "PASS",
+        "reason": "All original constraints preserved",
+        "incorrect_phrase": "",
+        "replacement": ""
+      }
+    },
+    "constraint_aware": {
+      "before": "Oranges (3) in green ceramic bowl on white marble countertop, sunlight casting shadows.",
+      "after": "Oranges (3) in green ceramic bowl on white marble countertop, sunlight casting shadows.",
+      "history": [
+        {
+          "round": 1,
+          "status": "REJECTED",
+          "reason": "Replacement not supported by original",
+          "critique": {
+            "status": "FAIL",
+            "reason": "Incorrect color for bowl",
+            "incorrect_phrase": "green ceramic bowl",
+            "replacement": "green ceramic bowl (white ceramic bowl)"
+          }
+        }
+      ],
+      "verification": {
+        "status": "FAIL",
+        "reason": "Incorrect color for bowl",
+        "incorrect_phrase": "green ceramic bowl",
+        "replacement": "green ceramic bowl (white ceramic bowl)"
+      }
+    }
+  },
+  "criteria": [
+    "Oranges are in a ceramic bowl",
+    "The bowl is on a marble kitchen counter",
+    "There is one bowl",
+    "The bowl contains multiple oranges",
+    "The counter is made of marble"
+  ],
+  "negative_prompt": "blurry, low quality, distorted, watermark, text",
+  "seed": 4124323295,
+  "seed_mode": "random",
+  "steps": 25,
+  "guidance_scale": 7.5,
+  "width": 512,
+  "height": 512,
+  "images": {
+    "original": "/content/promptlab_results/runs/20261204_151719_188029/original.png",
+    "zero_shot": "/content/promptlab_results/runs/20261204_151719_188029/zero_shot.png",
+    "few_shot": "/content/promptlab_results/runs/20261204_151719_188029/few_shot.png",
+    "constraint_aware": "/content/promptlab_results/runs/20261204_151719_188029/constraint_aware.png"
+  }
+}

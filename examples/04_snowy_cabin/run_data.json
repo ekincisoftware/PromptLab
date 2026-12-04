@@ -1,0 +1,91 @@
+{
+  "user_prompt": "A wooden cabin in a snowy forest",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "image_model": "Stable Diffusion 1.5",
+  "raw_prompts": {
+    "original": "A wooden cabin in a snowy forest",
+    "zero_shot": "A cozy wooden cabin nestled amidst a snowy forest with soft snowdrifts and flickering fireplace light.",
+    "few_shot": "A cozy wooden cabin nestled amidst a snowy forest, soft winter sunlight, frosty details, serene atmosphere.",
+    "constraint_aware": "A cozy wooden cabin nestled amidst a snowy forest with pine trees and a small stream nearby."
+  },
+  "corrected_prompts": {
+    "original": "A wooden cabin in a snowy forest",
+    "zero_shot": "A cozy wooden cabin nestled amidst a snowy forest with soft snowdrifts and flickering fireplace light.",
+    "few_shot": "A cozy wooden cabin nestled amidst a snowy forest, soft winter sunlight, frosty details, serene atmosphere.",
+    "constraint_aware": "A cozy wooden cabin nestled amidst a snowy forest with pine trees and a small stream nearby."
+  },
+  "final_prompts": {
+    "original": "A wooden cabin in a snowy forest",
+    "zero_shot": "A cozy wooden cabin nestled amidst a snowy forest with soft snowdrifts and flickering fireplace light.",
+    "few_shot": "A cozy wooden cabin nestled amidst a snowy forest, soft winter sunlight, frosty details, serene atmosphere.",
+    "constraint_aware": "A cozy wooden cabin nestled amidst a snowy forest with pine trees and a small stream nearby."
+  },
+  "correction_reports": {
+    "zero_shot": {
+      "before": "A cozy wooden cabin nestled amidst a snowy forest with soft snowdrifts and flickering fireplace light.",
+      "after": "A cozy wooden cabin nestled amidst a snowy forest with soft snowdrifts and flickering fireplace light.",
+      "history": [
+        {
+          "round": 1,
+          "status": "PASS"
+        }
+      ],
+      "verification": {
+        "status": "PASS",
+        "reason": "All original constraints preserved",
+        "incorrect_phrase": "",
+        "replacement": ""
+      }
+    },
+    "few_shot": {
+      "before": "A cozy wooden cabin nestled amidst a snowy forest, soft winter sunlight, frosty details, serene atmosphere.",
+      "after": "A cozy wooden cabin nestled amidst a snowy forest, soft winter sunlight, frosty details, serene atmosphere.",
+      "history": [
+        {
+          "round": 1,
+          "status": "PASS"
+        }
+      ],
+      "verification": {
+        "status": "PASS",
+        "reason": "All original constraints preserved",
+        "incorrect_phrase": "",
+        "replacement": ""
+      }
+    },
+    "constraint_aware": {
+      "before": "A cozy wooden cabin nestled amidst a snowy forest with pine trees and a small stream nearby.",
+      "after": "A cozy wooden cabin nestled amidst a snowy forest with pine trees and a small stream nearby.",
+      "history": [
+        {
+          "round": 1,
+          "status": "PASS"
+        }
+      ],
+      "verification": {
+        "status": "PASS",
+        "reason": "All original constraints preserved",
+        "incorrect_phrase": "",
+        "replacement": ""
+      }
+    }
+  },
+  "criteria": [
+    "A wooden cabin is visible",
+    "The cabin is in a snowy forest",
+    "The forest has snow covering the ground"
+  ],
+  "negative_prompt": "blurry, low quality, distorted, watermark, text",
+  "seed": 3324166024,
+  "seed_mode": "random",
+  "steps": 25,
+  "guidance_scale": 7.5,
+  "width": 512,
+  "height": 512,
+  "images": {
+    "original": "/content/promptlab_results/runs/20261204_150956_942364/original.png",
+    "zero_shot": "/content/promptlab_results/runs/20261204_150956_942364/zero_shot.png",
+    "few_shot": "/content/promptlab_results/runs/20261204_150956_942364/few_shot.png",
+    "constraint_aware": "/content/promptlab_results/runs/20261204_150956_942364/constraint_aware.png"
+  }
+}

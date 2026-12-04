@@ -1,0 +1,105 @@
+{
+  "user_prompt": "A yellow sunflower in a blue ceramic vase on a wooden table",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "image_model": "Stable Diffusion 1.5",
+  "raw_prompts": {
+    "original": "A yellow sunflower in a blue ceramic vase on a wooden table",
+    "zero_shot": "A vibrant yellow sunflower standing tall in a rustic blue ceramic vase, nestled on a weathered wooden table under a cloudy sky.",
+    "few_shot": "A vibrant yellow sunflower in a delicate blue ceramic vase on a rustic wooden table, sunlight streaming through a window, soft afternoon light, detailed floral and ceramic textures.",
+    "constraint_aware": "A single yellow sunflower centrally placed in a blue glazed ceramic vase sitting on a rustic wooden table."
+  },
+  "corrected_prompts": {
+    "original": "A yellow sunflower in a blue ceramic vase on a wooden table",
+    "zero_shot": "A vibrant yellow sunflower standing tall in a rustic blue ceramic vase, nestled on a weathered wooden table under a cloudy sky.",
+    "few_shot": "A vibrant yellow sunflower in a delicate blue ceramic vase on a rustic wooden table, sunlight streaming through a window, soft afternoon light, detailed floral and ceramic textures.",
+    "constraint_aware": "A single yellow sunflower centrally placed in a blue glazed ceramic vase sitting on a rustic wooden table."
+  },
+  "final_prompts": {
+    "original": "A yellow sunflower in a blue ceramic vase on a wooden table",
+    "zero_shot": "A vibrant yellow sunflower standing tall in a rustic blue ceramic vase, nestled on a weathered wooden table under a cloudy sky.",
+    "few_shot": "A vibrant yellow sunflower in a delicate blue ceramic vase on a rustic wooden table, sunlight streaming through a window, soft afternoon light, detailed floral and ceramic textures.",
+    "constraint_aware": "A single yellow sunflower centrally placed in a blue glazed ceramic vase sitting on a rustic wooden table."
+  },
+  "correction_reports": {
+    "zero_shot": {
+      "before": "A vibrant yellow sunflower standing tall in a rustic blue ceramic vase, nestled on a weathered wooden table under a cloudy sky.",
+      "after": "A vibrant yellow sunflower standing tall in a rustic blue ceramic vase, nestled on a weathered wooden table under a cloudy sky.",
+      "history": [
+        {
+          "round": 1,
+          "status": "REJECTED",
+          "reason": "Replacement not supported by original",
+          "critique": {
+            "status": "FAIL",
+            "reason": "Incorrect spatial relationship",
+            "incorrect_phrase": "under",
+            "replacement": "beside"
+          }
+        }
+      ],
+      "verification": {
+        "status": "FAIL",
+        "reason": "Incorrect spatial relationship",
+        "incorrect_phrase": "under",
+        "replacement": "beside"
+      }
+    },
+    "few_shot": {
+      "before": "A vibrant yellow sunflower in a delicate blue ceramic vase on a rustic wooden table, sunlight streaming through a window, soft afternoon light, detailed floral and ceramic textures.",
+      "after": "A vibrant yellow sunflower in a delicate blue ceramic vase on a rustic wooden table, sunlight streaming through a window, soft afternoon light, detailed floral and ceramic textures.",
+      "history": [
+        {
+          "round": 1,
+          "status": "PASS"
+        }
+      ],
+      "verification": {
+        "status": "PASS",
+        "reason": "All original constraints preserved",
+        "incorrect_phrase": "",
+        "replacement": ""
+      }
+    },
+    "constraint_aware": {
+      "before": "A single yellow sunflower centrally placed in a blue glazed ceramic vase sitting on a rustic wooden table.",
+      "after": "A single yellow sunflower centrally placed in a blue glazed ceramic vase sitting on a rustic wooden table.",
+      "history": [
+        {
+          "round": 1,
+          "status": "REJECTED",
+          "reason": "Potentially equivalent singular expression",
+          "critique": {
+            "status": "FAIL",
+            "reason": "Wrong number of sunflowers",
+            "incorrect_phrase": "A single yellow sunflower",
+            "replacement": "A yellow sunflower"
+          }
+        }
+      ],
+      "verification": {
+        "status": "FAIL",
+        "reason": "Wrong number of sunflowers",
+        "incorrect_phrase": "A single yellow sunflower",
+        "replacement": "A yellow sunflower"
+      }
+    }
+  },
+  "criteria": [
+    "A yellow sunflower is visible",
+    "The sunflower is in a blue ceramic vase",
+    "The vase is on a wooden table"
+  ],
+  "negative_prompt": "blurry, low quality, distorted, watermark, text",
+  "seed": 1141523295,
+  "seed_mode": "random",
+  "steps": 25,
+  "guidance_scale": 7.5,
+  "width": 512,
+  "height": 512,
+  "images": {
+    "original": "/content/promptlab_results/runs/20261201_215043_153941/original.png",
+    "zero_shot": "/content/promptlab_results/runs/20261201_215043_153941/zero_shot.png",
+    "few_shot": "/content/promptlab_results/runs/20261201_215043_153941/few_shot.png",
+    "constraint_aware": "/content/promptlab_results/runs/20261201_215043_153941/constraint_aware.png"
+  }
+}

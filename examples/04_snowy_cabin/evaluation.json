@@ -1,0 +1,56 @@
+{
+  "criteria": [
+    "A wooden cabin is visible",
+    "The cabin is in a snowy forest",
+    "The forest has snow covering the ground"
+  ],
+  "results": {
+    "Original": {
+      "passed": 3,
+      "total": 3,
+      "cps": 100,
+      "selected_criteria": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Zero-shot": {
+      "passed": 3,
+      "total": 3,
+      "cps": 100,
+      "selected_criteria": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Few-shot": {
+      "passed": 3,
+      "total": 3,
+      "cps": 100,
+      "selected_criteria": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Constraint-aware": {
+      "passed": 3,
+      "total": 3,
+      "cps": 100,
+      "selected_criteria": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "best_methods": [
+    "Original",
+    "Zero-shot",
+    "Few-shot",
+    "Constraint-aware"
+  ],
+  "best_score": 100
+}

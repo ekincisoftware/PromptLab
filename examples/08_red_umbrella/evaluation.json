@@ -1,0 +1,58 @@
+{
+  "criteria": [
+    "A man is walking in a city park",
+    "The man is carrying a red umbrella",
+    "It is raining and storming in the background",
+    "The man is the main subject",
+    "The park setting is rainy and stormy"
+  ],
+  "results": {
+    "Original": {
+      "passed": 3,
+      "total": 5,
+      "cps": 60,
+      "selected_criteria": [
+        1,
+        2,
+        4
+      ]
+    },
+    "Zero-shot": {
+      "passed": 3,
+      "total": 5,
+      "cps": 60,
+      "selected_criteria": [
+        1,
+        2,
+        4
+      ]
+    },
+    "Few-shot": {
+      "passed": 3,
+      "total": 5,
+      "cps": 60,
+      "selected_criteria": [
+        1,
+        2,
+        4
+      ]
+    },
+    "Constraint-aware": {
+      "passed": 3,
+      "total": 5,
+      "cps": 60,
+      "selected_criteria": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "best_methods": [
+    "Original",
+    "Zero-shot",
+    "Few-shot",
+    "Constraint-aware"
+  ],
+  "best_score": 60
+}

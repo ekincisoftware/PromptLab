@@ -1,0 +1,105 @@
+{
+  "user_prompt": "A red rose in a glass vase on a wooden table",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "image_model": "Stable Diffusion 1.5",
+  "raw_prompts": {
+    "original": "A red rose in a glass vase on a wooden table",
+    "zero_shot": "A vibrant red rose standing upright in a clear glass vase, nestled on a rustic wooden table under a window.",
+    "few_shot": "A vibrant red rose in a glass vase on a rustic wooden table, soft evening light, detailed petals, ambient shadows.",
+    "constraint_aware": "A single red rose in a clear glass vase sits centrally on a rustic wooden table."
+  },
+  "corrected_prompts": {
+    "original": "A red rose in a glass vase on a wooden table",
+    "zero_shot": "A vibrant red rose standing upright in a clear glass vase, nestled on a rustic wooden table under a window.",
+    "few_shot": "A vibrant red rose in a glass vase on a rustic wooden table, soft evening light, detailed petals, ambient shadows.",
+    "constraint_aware": "A single red rose in a clear glass vase sits centrally on a rustic wooden table."
+  },
+  "final_prompts": {
+    "original": "A red rose in a glass vase on a wooden table",
+    "zero_shot": "A vibrant red rose standing upright in a clear glass vase, nestled on a rustic wooden table under a window.",
+    "few_shot": "A vibrant red rose in a glass vase on a rustic wooden table, soft evening light, detailed petals, ambient shadows.",
+    "constraint_aware": "A single red rose in a clear glass vase sits centrally on a rustic wooden table."
+  },
+  "correction_reports": {
+    "zero_shot": {
+      "before": "A vibrant red rose standing upright in a clear glass vase, nestled on a rustic wooden table under a window.",
+      "after": "A vibrant red rose standing upright in a clear glass vase, nestled on a rustic wooden table under a window.",
+      "history": [
+        {
+          "round": 1,
+          "status": "REJECTED",
+          "reason": "Replacement not supported by original",
+          "critique": {
+            "status": "FAIL",
+            "reason": "Incorrect spatial relationship",
+            "incorrect_phrase": "under",
+            "replacement": "beside"
+          }
+        }
+      ],
+      "verification": {
+        "status": "FAIL",
+        "reason": "Incorrect spatial relationship",
+        "incorrect_phrase": "under",
+        "replacement": "beside"
+      }
+    },
+    "few_shot": {
+      "before": "A vibrant red rose in a glass vase on a rustic wooden table, soft evening light, detailed petals, ambient shadows.",
+      "after": "A vibrant red rose in a glass vase on a rustic wooden table, soft evening light, detailed petals, ambient shadows.",
+      "history": [
+        {
+          "round": 1,
+          "status": "PASS"
+        }
+      ],
+      "verification": {
+        "status": "PASS",
+        "reason": "All original constraints preserved",
+        "incorrect_phrase": "",
+        "replacement": ""
+      }
+    },
+    "constraint_aware": {
+      "before": "A single red rose in a clear glass vase sits centrally on a rustic wooden table.",
+      "after": "A single red rose in a clear glass vase sits centrally on a rustic wooden table.",
+      "history": [
+        {
+          "round": 1,
+          "status": "REJECTED",
+          "reason": "Potentially equivalent singular expression",
+          "critique": {
+            "status": "FAIL",
+            "reason": "Wrong number of roses",
+            "incorrect_phrase": "A single red rose",
+            "replacement": "A red rose"
+          }
+        }
+      ],
+      "verification": {
+        "status": "FAIL",
+        "reason": "Wrong number of roses",
+        "incorrect_phrase": "A single red rose",
+        "replacement": "A red rose"
+      }
+    }
+  },
+  "criteria": [
+    "A red rose is visible",
+    "The rose is in a glass vase",
+    "The vase is on a wooden table"
+  ],
+  "negative_prompt": "blurry, low quality, distorted, watermark, text",
+  "seed": 4035325232,
+  "seed_mode": "random",
+  "steps": 25,
+  "guidance_scale": 7.5,
+  "width": 512,
+  "height": 512,
+  "images": {
+    "original": "/content/promptlab_results/runs/20261204_150540_941102/original.png",
+    "zero_shot": "/content/promptlab_results/runs/20261204_150540_941102/zero_shot.png",
+    "few_shot": "/content/promptlab_results/runs/20261204_150540_941102/few_shot.png",
+    "constraint_aware": "/content/promptlab_results/runs/20261204_150540_941102/constraint_aware.png"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "criteria": [
+    "A wooden cabin is visible",
+    "The cabin is beside a lake",
+    "Pine trees are visible near the cabin",
+    "Snow-covered mountains are visible in the background",
+    "The lake is adjacent to the cabin"
+  ],
+  "results": {
+    "Original": {
+      "passed": 4,
+      "total": 5,
+      "cps": 80,
+      "selected_criteria": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    "Zero-shot": {
+      "passed": 2,
+      "total": 5,
+      "cps": 40,
+      "selected_criteria": [
+        1,
+        3
+      ]
+    },
+    "Few-shot": {
+      "passed": 2,
+      "total": 5,
+      "cps": 40,
+      "selected_criteria": [
+        1,
+        3
+      ]
+    },
+    "Constraint-aware": {
+      "passed": 5,
+      "total": 5,
+      "cps": 100,
+      "selected_criteria": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "best_methods": [
+    "Constraint-aware"
+  ],
+  "best_score": 100
+}
